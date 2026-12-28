@@ -16,19 +16,19 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 26
 
       - name: Install dependencies
         run: npm ci
 
       - name: Run Security Audit
         run: |
-          npm audit --audit-level=moderate echo "Security audit completed with warnings."
+          npm audit --audit-level=moderate
         continue-on-error: false
 
       - name: Run Lint
