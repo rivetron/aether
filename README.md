@@ -2,7 +2,7 @@
   <img src="logo.svg" alt="Logo">
 </p>
 
-# 🌬️ Aether
+# 🌬️ aether
 
 ![Node.js Version](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-007ACC?logo=typescript&logoColor=white)
@@ -12,7 +12,7 @@
 ![Vitest](https://img.shields.io/badge/Vitest-testing-646CFF?logo=vitest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
 
-**Aether** is a minimal yet powerful Node.js starter template for building functional **CLI tools** and **packages**.  
+**aether** is a minimal yet powerful Node.js starter template for building functional **CLI tools** and **packages**.  
 It comes pre-configured with TypeScript, linting, formatting, and testing tools, making it easy to bootstrap new projects without repetitive setup.
 
 ---
@@ -81,5 +81,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE.md) fi
 ## 🙌 Acknowledgments
 
 - Designed for developers building **Node.js CLIs and libraries**.
-- Inspired by the lightness of **Aether**, this template provides clarity and flow to new projects.
+- Inspired by the lightness of **aether**, this template provides clarity and flow to new projects.
 - Made with ❤️ to save time on repetitive setup and let you focus on coding.

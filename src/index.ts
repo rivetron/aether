@@ -1,5 +1,5 @@
 const main = (): string => {
-	return "Welcome to Aether!";
+	return "Welcome to aether!";
 };
 
 console.log(main());
